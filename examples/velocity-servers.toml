@@ -1,0 +1,9 @@
+# Merge these keys into the real Velocity configuration.
+player-info-forwarding-mode = "modern"
+forwarding-secret-file = "forwarding.secret"
+
+[servers]
+lobby = "172.30.50.1:25579"
+season1 = "172.30.50.1:25566"
+skiddycult = "172.30.50.1:25580"
+try = ["lobby"]

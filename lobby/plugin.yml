@@ -1,0 +1,8 @@
+name: WorldSelector
+version: 2.0.0
+main: dev.senz.lobby.WorldSelector
+api-version: '26.1'
+author: senz
+commands:
+  servers:
+    description: Open the SMP menu

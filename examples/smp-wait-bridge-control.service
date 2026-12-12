@@ -1,0 +1,15 @@
+[Unit]
+Description=SMP wake and sleep bridge
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/smp-waiting
+Environment=SMP_PANEL_ROOT=/var/www/reviactyl
+ExecStart=/usr/bin/php -S 172.30.50.1:25577 /opt/smp-waiting/control.php
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

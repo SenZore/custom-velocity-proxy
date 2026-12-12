@@ -1,0 +1,8 @@
+/dist/
+/.classpath
+*.class
+*.jar
+*.secret
+control-url
+/config.yml
+/servers.json

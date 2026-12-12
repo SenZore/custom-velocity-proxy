@@ -1,0 +1,16 @@
+menu-title: 'Choose an SMP'
+scoreboard-title: 'SMP Lobby'
+credit: 'senz'
+servers:
+  - id: '11111111-1111-4111-8111-111111111111'
+    alias: season1
+    name: 'SMP Season 1'
+    button: 'SMP Season 1'
+    idle-seconds: 600
+    password-hash: ''
+  - id: '22222222-2222-4222-8222-222222222222'
+    alias: skiddycult
+    name: 'SkiddyCult SMP'
+    button: 'SkiddyCult SMP'
+    idle-seconds: 600
+    password-hash: ''
